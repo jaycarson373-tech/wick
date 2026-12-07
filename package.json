@@ -1,0 +1,31 @@
+{
+  "name": "wick",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4700",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4701",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@solana/kit": "8.5.0",
+    "@vercel/blob": "^1.1.1",
+    "@wallet-standard/app": "1.1.0",
+    "bs58": "6.0.0",
+    "buffer": "6.0.3",
+    "lightweight-charts": "4.2.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.4",
+    "vitest": "^5.0.4"
+  }
+}
